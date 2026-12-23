@@ -1,2 +1,3 @@
 # GitPracticeProject
-My first project to practise Git operations
+My first project to practise Git operations and gitactions
+
